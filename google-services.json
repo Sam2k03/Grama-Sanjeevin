@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "1234567890",
+    "project_id": "grama-sanjeevini-placeholder",
+    "storage_bucket": "grama-sanjeevini-placeholder.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1234567890:android:abc123def456",
+        "android_client_info": {
+          "package_name": "com.example.gramasanjeevini"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "PLACEHOLDER_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
